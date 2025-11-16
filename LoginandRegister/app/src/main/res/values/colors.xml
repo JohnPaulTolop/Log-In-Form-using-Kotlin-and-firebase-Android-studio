@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="Beige">#ECDFCC</color>
+    <color name="olive_green">#697565</color>
+    <color name="dark_forest">#3C3D37</color>
+    <color name="deep_forest">#181C14</color>
+    <color name="light_beige">#d0c3b1</color>
+    <color name="Black">#000000</color>
+    <color name="White">#FFFF</color>
+
+</resources>

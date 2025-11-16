@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:background="@color/deep_forest">
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="75dp"
+        android:src="@drawable/logolvf"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/Beige"
+        android:text="Local\nVolunteer\nFinder"
+        android:textSize="23dp"
+        android:fontFamily="@font/raleway_semibold"
+        android:layout_marginLeft="218dp"
+        android:layout_marginTop="79dp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:text="Change\nBegins\nWith\nYou!"
+        android:fontFamily="@font/raleway_extrabold"
+        android:textSize="60dp"
+        android:layout_marginTop="250dp"
+        android:textColor="@color/Beige"
+        android:lineSpacingExtra="10dp"
+        android:letterSpacing="0.09" />
+
+    <Button
+        android:id="@+id/btn_sign_in"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="140dp"
+        android:layout_marginTop="680dp"
+        android:backgroundTint="@color/dark_forest"
+        android:text="SIGN IN"
+        android:textColor="@color/Beige"
+        android:textSize="25dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="OR SIGN IN WITH"
+        android:layout_marginTop="740dp"
+        android:layout_marginLeft="145dp"
+        android:fontFamily="@font/raleway_regular"
+        android:letterSpacing="0.09"
+        android:textColor="@color/Beige"/>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="@color/Beige"
+        android:layout_marginTop="780dp"/>
+
+</RelativeLayout>

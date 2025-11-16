@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+   xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/deep_forest">
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/logolvf"
+        android:layout_marginTop="105dp"
+        android:layout_marginLeft="270dp"/>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:layout_marginTop="109dp"
+        android:background="@color/Beige"
+        android:layout_marginRight="260dp"/>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="@color/Beige"
+        android:layout_marginTop="135dp"
+        android:layout_marginRight="190dp"/>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:layout_marginTop="160dp"
+        android:background="@color/Beige"
+        android:layout_marginRight="230dp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Great to"
+        android:textColor="@color/Beige"
+        android:layout_marginTop="170dp"
+        android:textSize="65dp"
+        android:layout_marginLeft="20dp"
+        android:fontFamily="@font/raleway_bold"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="have you"
+        android:textColor="@color/Beige"
+        android:textSize="65dp"
+        android:fontFamily="@font/raleway_bold"
+        android:layout_marginTop="235dp"
+        android:layout_marginLeft="20dp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back!"
+        android:layout_marginTop="310dp"
+        android:textSize="65dp"
+        android:layout_marginLeft="20dp"
+        android:fontFamily="@font/raleway_bold"
+        android:textColor="@color/dark_forest"/>
+
+    <EditText
+        android:id="@+id/txt_log_email"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="425dp"
+        android:background="@drawable/rounder_cornerlogin"
+        android:drawableLeft="@drawable/email_add"
+        android:fontFamily="@font/raleway_bold"
+        android:hint="Email Address"
+        android:inputType="textEmailAddress"
+        android:padding="20dp"
+        android:paddingEnd="130dp"
+        android:textAlignment="center"
+        android:textColorHint="@color/Beige"
+        android:textSize="20dp" />
+
+    <EditText
+        android:id="@+id/txt_log_pass"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:background="@drawable/rounder_cornerlogin"
+        android:drawableLeft="@drawable/lock"
+        android:textSize="20dp"
+        android:padding="20dp"
+        android:paddingEnd="170dp"
+        android:inputType="textPassword"
+        android:layout_marginTop="525dp"
+        android:textColorHint="@color/Beige"
+        android:layout_marginLeft="30dp"
+        android:paddingStart="20dp"
+        android:textAlignment="center"
+        android:fontFamily="@font/raleway_bold"/>
+    <Button
+        android:id="@+id/btnlog_in"
+        android:layout_width="330dp"
+        android:layout_height="76dp"
+        android:layout_marginTop="650dp"
+        android:layout_marginLeft="90dp"
+        android:text="LOG IN"
+        android:textColor="@color/deep_forest"
+        android:fontFamily="@font/raleway_medium"
+        android:backgroundTint="@color/Beige"
+        android:layout_marginRight="90dp"/>
+    <CheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="600dp"
+        android:textColorHint="@color/Beige"
+        android:text="Remember for 30 days"
+        android:textColor="@color/Beige"
+        android:layout_marginLeft="40dp"
+        />
+
+    <TextView
+        android:id="@+id/txt_L_forget_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Forget Password?"
+        android:fontFamily="@font/raleway_italic"
+        android:layout_marginTop="730dp"
+        android:layout_marginLeft="50dp"
+        android:textColor="@color/Beige"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dont have Account?"
+        android:fontFamily="@font/raleway_italic"
+        android:textColor="@color/Beige"
+        android:layout_marginTop="800dp"
+        android:layout_marginLeft="126dp"/>
+
+    <TextView
+        android:id="@+id/txt_signup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="260dp"
+        android:layout_marginTop="800dp"
+        android:fontFamily="@font/raleway_semibold"
+        android:text="Sign Up"
+        android:textColor="@color/Beige" />
+    <ProgressBar
+        android:id="@+id/login_progressbar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_gravity="center"
+        android:indeterminate="true"/>
+
+</RelativeLayout>
